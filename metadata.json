@@ -1,0 +1,6 @@
+{
+  "name": "Orienta UAH",
+  "description": "Aplicación móvil de orientación peatonal dentro del campus de la Universidad Alberto Hurtado desde la Entrada Alameda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

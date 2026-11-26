@@ -1,0 +1,306 @@
+{
+  "Resumen_Piloto": {
+    "Título": "ORIENTA UAH — MATRIZ MAESTRA DE RUTAS Y TRAZADO VISUAL",
+    "Punto de inicio": "Punto Fijo Único de Inicio: Entrada Alameda (Av. Libertador Bernardo O'Higgins 1825 — Salida Metro Los Héroes)",
+    "INDICADORES DEL PILOTO": [
+      {
+        "Indicador": "Total de rutas definidas",
+        "Valor": 13
+      },
+      {
+        "Indicador": "Rutas verificadas en terreno",
+        "Valor": 0
+      },
+      {
+        "Indicador": "Rutas en borrador (solo mapa)",
+        "Valor": 0
+      },
+      {
+        "Indicador": "Rutas por ubicar en terreno (ej. Salas D)",
+        "Valor": 0
+      },
+      {
+        "Indicador": "Rayitas dibujadas y listas",
+        "Valor": 13
+      },
+      {
+        "Indicador": "Tiempo promedio de caminata (min)",
+        "Valor": 3.3846153846153846
+      }
+    ],
+    "DISTRIBUCIÓN DE RUTAS POR CAMPUS": [
+      {
+        "Campus / Sector": "Campus Central",
+        "Cant. Rutas": 9,
+        "% del Piloto": 0.6923076923076923
+      },
+      {
+        "Campus / Sector": "Campus Norte",
+        "Cant. Rutas": 2,
+        "% del Piloto": 0.15384615384615385
+      },
+      {
+        "Campus / Sector": "Campus Poniente",
+        "Cant. Rutas": 2,
+        "% del Piloto": 0.15384615384615385
+      },
+      {
+        "Campus / Sector": "Por confirmar",
+        "Cant. Rutas": 0,
+        "% del Piloto": 0
+      }
+    ],
+    "CONVENCIÓN SUGERIDA PARA DIBUJAR LAS 'RAYITAS' SOBRE EL MAPA (CU-01B y CU-01C)": [
+      {
+        "Elemento Visual": "Punto Fijo de Inicio",
+        "Estilo de Línea / Ícono": "Pin / Círculo con estrella",
+        "Color Sugerido (HEX)": "#1F3347 (Azul Oscuro)",
+        "Cuándo Usarlo": "Siempre fijo en la flecha de Entrada Alameda (entre Edif. 1 y 18)."
+      },
+      {
+        "Elemento Visual": "Tramo interior Campus Central",
+        "Estilo de Línea / Ícono": "Línea continua gruesa (4 px)",
+        "Color Sugerido (HEX)": "#0077B6 (Azul)",
+        "Cuándo Usarlo": "Recorridos dentro del patio principal sin salir a la calle."
+      },
+      {
+        "Elemento Visual": "Cruce de calle exterior",
+        "Estilo de Línea / Ícono": "Línea punteada / segmentada",
+        "Color Sugerido (HEX)": "#D62828 (Rojo alerta)",
+        "Cuándo Usarlo": "Al cruzar Erasmo Escala (Norte), Cienfuegos (Poniente) o Alm. Barroso."
+      },
+      {
+        "Elemento Visual": "Tramo Campus Norte / Poniente",
+        "Estilo de Línea / Ícono": "Línea continua gruesa (4 px)",
+        "Color Sugerido (HEX)": "#2A9D8F (Verde)",
+        "Cuándo Usarlo": "Desde el portón del campus externo hasta la puerta del edificio destino."
+      },
+      {
+        "Elemento Visual": "Punto de Referencia (ej. Castaño)",
+        "Estilo de Línea / Ícono": "Punto pequeño numerado (1, 2, 3)",
+        "Color Sugerido (HEX)": "#E76F51 (Naranjo)",
+        "Cuándo Usarlo": "Coincide con los pasos escritos y comentarios de referencia en pantalla."
+      },
+      {
+        "Elemento Visual": "Destino Final (Salas)",
+        "Estilo de Línea / Ícono": "Pin de llegada + recuadro",
+        "Color Sugerido (HEX)": "#C0563B (Terracota UAH)",
+        "Cuándo Usarlo": "Marca el acceso exacto del edificio o bloque de salas seleccionado."
+      }
+    ]
+  },
+  "Rutas_Salas": {
+    "Título": "PLANILLA DE DEFINICIÓN DE RUTAS Y TRAZADO — ORIENTA UAH (DESDE ENTRADA ALAMEDA)",
+    "Nota": "Completa o ajusta la columna 'Comentarios / Referencias Visuales' en terreno (ej. Castaño, bancas, escaleras) y actualiza el estado de la rayita.",
+    "Rutas": [
+      {
+        "ID Ruta": "RUT-01",
+        "Destino / Salas": "Salas A",
+        "N° Mapa": "1",
+        "Edificio / Casa": "Edificio San Alberto Hurtado (Fac. de Ingeniería)",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda.\n2. Avanza unos metros hacia el interior.\n3. El Edificio San Alberto Hurtado queda inmediatamente a tu mano derecha.\n4. Ingresa por el acceso principal del edificio para buscar tu Sala A.",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Es el primer edificio grande apenas entras por Alameda a mano izquierda.Tienes acceso por los ascensores o la escalera. Verás el mesón de los guardias.",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea corta (azul): parte en flecha Entrada Alameda, sube recto un tramo breve y gira 90° a la izquierda entrando al bloque N° 1 su destino es el punto blanco.",
+        "Tiempo Est. (min)": 1,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image1.png",
+        "Última Verificación": "2026-11-19"
+      },
+      {
+        "ID Ruta": "RUT-02",
+        "Destino / Salas": "Salas E / Auditorio Manuel Larraín",
+        "N° Mapa": "11",
+        "Edificio / Casa": "Edificio Manuel Larraín",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y camina derecho hacia el norte por el pasillo/patio central.\n2. Pasarás dejando a tu derecha Casa Central (2), Biblioteca Central (3) y Casino Central (4).\n3. Sigue recto pasando al costado del Ágora (10).\n4. Al fondo del patio central, frente a ti verás el Edificio Manuel Larraín (Salas E).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Camino completamente recto hacia el fondo del campus. Pasarás al lado del Casino y luego junto al Ágora central. [Confirmar en terreno: ej. pasas al lado del Castaño].",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): sube recto desde Entrada Alameda por todo el pasillo central entre bloques (1-2-3-4-5 a la derecha y 16-15-14 a la izquierda), bordea el Ágora (10) por la derecha y termina en la puerta sur del bloque N° 11.",
+        "Tiempo Est. (min)": 4,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image2.png",
+        "Última Verificación": "2026-11-19"
+      },
+      {
+        "ID Ruta": "RUT-03",
+        "Destino / Salas": "Salas K",
+        "N° Mapa": "13",
+        "Edificio / Casa": "Casa Luis de Valdivia SJ (Fac. de Derecho)",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y avanza por el patio central hacia el norte.\n2. Pasa entre el Espacio Vicente Huidobro (16) a tu izquierda y la Biblioteca (3) a tu derecha.\n3. Al llegar a la altura de Aula Magna (14), gira a la izquierda (hacia calle Cienfuegos).\n4. Verás el acceso a Casa Luis de Valdivia (Salas K) al costado izquierdo.",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Referencia clave: toma como guía el Aula Magna (14) y Casa Vicente Huidobro (15); las Salas K quedan hacia el borde oeste (lado calle Cienfuegos). [Agregar ref. local].",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): sube desde Entrada Alameda por el corredor central hasta quedar entre 15 y 14, dobla a la izquierda rodeando 14/15 hacia el bloque N° 13.",
+        "Tiempo Est. (min)": 3,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image3.png",
+        "Última Verificación": "2026-11-19"
+      },
+      {
+        "ID Ruta": "RUT-04",
+        "Destino / Salas": "Salas N / Sala Melina Furman",
+        "N° Mapa": "23",
+        "Edificio / Casa": "Edificio Salas N",
+        "Campus / Sector": "Campus Norte",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "Sí - Erasmo Escala",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y cruza todo el Campus Central en línea recta hacia el norte (pasando Casino 4 y Ágora 10).\n2. Sal por el portón norte hacia calle Erasmo Escala (entre Edificio 11 y 9).\n3. Cruza calle Erasmo Escala y entra al Campus Norte por el acceso entre Casas 19 y 20.\n4. Camina hacia el fondo norte del patio hasta llegar al edificio de Salas N (23).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Debes salir del Campus Central y cruzar la calle Erasmo Escala. Al entrar al Campus Norte, sigue hasta el último edificio del fondo. [Agregar ref. local: ej. cafetería / escalera].",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea azul hasta el portón norte (entre 11 y 9) -> Línea punteada roja cruzando calle Erasmo Escala en diagonal leve hacia la flecha entre 20 y 19 -> Línea verde hacia el norte hasta bloque N° 23.",
+        "Tiempo Est. (min)": 6,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image4.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-05",
+        "Destino / Salas": "Salas de Arte",
+        "N° Mapa": "21",
+        "Edificio / Casa": "Salas de Arte",
+        "Campus / Sector": "Campus Norte",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "Sí - Erasmo Escala",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Recorre el Campus Central hacia el norte hasta el portón de salida en Erasmo Escala.\n2. Cruza Erasmo Escala e ingresa al Campus Norte (entre Casas 19 y 20).\n3. Avanza hacia el patio interior y gira ligeramente a la derecha, detrás de Casa Patricio Cariola (19).\n4. Encontrarás el bloque de Salas de Arte (21).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Queda en el Campus Norte, en el sector derecho del patio interior, justo antes de Dirección de Admisión (22). [Agregar ref. local].",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Igual a RUT-04 hasta cruzar Erasmo Escala -> Línea verde entra entre 20 y 19, sube al patio y gira a la derecha hacia el bloque N° 21.",
+        "Tiempo Est. (min)": 5,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image5.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-06",
+        "Destino / Salas": "Salas L",
+        "N° Mapa": "25",
+        "Edificio / Casa": "Casa Pierre Bigo SJ",
+        "Campus / Sector": "Campus Poniente",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "Sí - Cienfuegos",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y camina hacia el norte hasta el patio central.\n2. Gira a la izquierda por el pasillo que pasa junto al Espacio Vicente Huidobro (16) hacia la salida de calle Cienfuegos.\n3. Cruza calle Cienfuegos e ingresa al Campus Poniente por el acceso junto al bloque 26.\n4. Avanza hacia el sector norte de esa manzana para llegar a Casa Pierre Bigo (Salas L).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Línea azul sube desde Entrada Alameda, gira a la izquierda pasando entre 16 y 15 hasta la flecha de Cienfuegos -> Línea punteada roja cruza Cienfuegos hacia la flecha junto a 26 -> Línea verde sube hasta bloque N° 25",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Linea azul por la vereda de Alameda hasta doblar a la derecha por Cienfuegos linea rojo punteada. Luego linea verde hasta llegar al punto 26",
+        "Tiempo Est. (min)": 5,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image6.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-07",
+        "Destino / Salas": "Salas J / Centro Deportivo",
+        "N° Mapa": "26",
+        "Edificio / Casa": "Casa Jorge González Förster SJ",
+        "Campus / Sector": "Campus Poniente",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "Sí - Cienfuegos",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y avanza hacia el patio central.\n2. Dobla a la izquierda pasando por el costado del Espacio Vicente Huidobro (16) hasta la salida hacia calle Cienfuegos.\n3. Cruza calle Cienfuegos en dirección al Campus Poniente.\n4. El acceso a Casa Jorge González Förster (Salas J) está justo al ingresar.",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Es el edificio más cercano al cruce de Cienfuegos en Campus Poniente, junto al Centro Deportivo (Cancha al fondo) y Comunitario. ",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Linea azul por la vereda de Alameda hasta doblar a la derecha por Cienfuegos linea rojo punteada. Luego linea verde hasta llegar al punto N° 26",
+        "Tiempo Est. (min)": 4,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image6.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-08",
+        "Destino / Salas": "Salas D ",
+        "N° Mapa": "S/N",
+        "Edificio / Casa": "Casa Esperanza",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y avanza hacia el patio central.\n2. Sigue recto pasando por tu derecha el casino central  .3. A continuación pasaras a tu izquierda el Agorá .\n4. Doblas a tu derecha y llegaras a la Casa Esperanza.",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Está casi al frente del Ágora, a mano derecha verás un edificio con colores blancos y con tercer piso, avanzas hacia el fondo y llegaras a Casa Esperanza.",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): sube recto desde Entrada Alameda pasando por el patio central, llegando al agora gira a la derecha para llegar al  medio de los dos bloques N°8 y N°7.",
+        "Tiempo Est. (min)": 3,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image7.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-09",
+        "Destino / Salas": "Biblioteca Central",
+        "N° Mapa": "3",
+        "Edificio / Casa": "Biblioteca Central",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y camina recto hacia el norte.\n2. Deja atrás el Edificio San Alberto Hurtado (1) y Casa Central (2) a tu mano derecha.\n3. Justo a continuación, a tu derecha, está el acceso a la Biblioteca Central (3).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Muy fácil de ubicar en el borde derecho del patio principal, justo antes del Casino Central (4). [Agregar ref. local: ej. pasas al lado del Castaño].",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): sube recto desde Entrada Alameda pasando por el borde izquierdo de los bloques 1 y 2, y gira a la derecha hacia el bloque N° 3.",
+        "Tiempo Est. (min)": 2,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image8.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-10",
+        "Destino / Salas": "Casino Central",
+        "N° Mapa": "4",
+        "Edificio / Casa": "Casino Central",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y camina derecho hacia el norte por el pasillo central.\n2. Pasa frente a Edificio 1, Casa Central (2) y Biblioteca Central (3) a tu derecha.\n3. Inmediatamente después de la Biblioteca encontrarás el Casino Central (4).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Está justo en la mitad derecha del Campus Central, frente a los patios y cerca del Espacio Vicente Huidobro (16).",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): sube recto desde Entrada Alameda pasando 1, 2 y 3, y gira a la derecha entrando al bloque N° 4.",
+        "Tiempo Est. (min)": 2,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image9.png",
+        "Última Verificación": 46350
+      },
+      {
+        "ID Ruta": "RUT-11",
+        "Destino / Salas": "Aula Magna / Primeros Auxilios",
+        "N° Mapa": "14",
+        "Edificio / Casa": "Aula Magna",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y avanza recto por el patio central.\n2. Al llegar a la altura del Casino Central (4), sigue un poco más al norte.\n3. Verás el Ágora (10) en el centro del patio; justo a la izquierda del Ágora está el Aula Magna (14).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Punto muy reconocible al lado izquierdo del Ágora (10). Aquí también está la Sala de Primeros Auxilios y Sala de Lactancia.",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): sube desde Entrada Alameda por el corredor central hasta pasar el bloque 15, gira ligeramente a la izquierda hacia el bloque N° 14.",
+        "Tiempo Est. (min)": 3,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image10.png",
+        "Última Verificación": 46352
+      },
+      {
+        "ID Ruta": "RUT-12",
+        "Destino / Salas": "Casa de Estudiantes / Labs Comp.",
+        "N° Mapa": "17",
+        "Edificio / Casa": "Casa de Estudiantes",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "No",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Ingresa por Entrada Alameda y avanza unos metros hasta el primer cruce interior.\n2. Gira a la izquierda pasando por detrás del Edificio Pedro Arrupe (18).\n3. Sigue hacia el borde izquierdo (lado Cienfuegos) hasta llegar a Casa de Estudiantes (17).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "Queda en la esquina suroeste del Campus Central (sector Cienfuegos). Aquí están Trayectoria Estudiantil y Laboratorios de Computación. Pasaras al lado de la Tienda Castaño y ver+as una pileta.",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea continua (azul): parte en Entrada Alameda, sube un tramo corto, dobla a la izquierda rodeando el bloque 18 por arriba y llega al bloque N° 17.",
+        "Tiempo Est. (min)": 2,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image11.png",
+        "Última Verificación": 46352
+      },
+      {
+        "ID Ruta": "RUT-13",
+        "Destino / Salas": "Instituto de Música",
+        "N° Mapa": "6",
+        "Edificio / Casa": "Casa Bernardo Havestadt SJ",
+        "Campus / Sector": "Campus Central",
+        "Punto Fijo de Inicio": "Entrada Alameda (Salida Metro Los Héroes)",
+        "¿Cruza calle?": "Sí - Almirante Barroso",
+        "Ruta Escrita Paso a Paso (para CU-01C)": "1. Desde Entrada Alameda (por fuera), camina hacia la derecha hasta la esquina de Almirante Barroso.\n2. Dobla a la izquierda (norte) por Almirante Barroso y camina media cuadra.\n3. Cruza la calle hacia la vereda oriente: frente a Casa Hernán Larraín (5) está Casa Bernardo Havestadt (6).",
+        "Comentarios / Referencias Visuales (ej. Castaño)": "OJO: Para este edificio conviene caminar por el exterior (Alameda -> Almirante Barroso) o confirmar si existe salida peatonal directa por Almirante Barroso.",
+        "Guía para Dibujar la 'Rayita' en el Mapa": "Línea azul por vereda exterior de Alameda hacia la derecha, dobla al norte por Almirante Barroso -> Línea punteada roja cruza Almirante Barroso hacia la flecha del bloque N° 6.",
+        "Tiempo Est. (min)": 4,
+        "Estado Rayita": "Lista",
+        "Verificación Terreno": "Imagenes_Orienta_UAH/image12.png",
+        "Última Verificación": 46352
+      }
+    ]
+  }
+}
